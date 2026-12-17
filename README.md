@@ -1,16 +1,19 @@
-## Hi there 👋
+# John Vundi
 
-<!--
-**johnVundi/johnVundi** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+**Growth Systems Lead at Vantage Media · Software engineer · AI automation**
 
-Here are some ideas to get you started:
+I build marketing that keeps working after the campaign ends.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+At Vantage Media I help US businesses pull scattered marketing into one connected system: websites and online stores that sell, a CRM that remembers every customer, and AI-assisted content that still sounds like the brand.
+
+I started as a software engineer and still think like one. Before I reach for a tool, I want to know where the team gets stuck, where leads go quiet, and what a good month looks like in numbers.
+
+### What I work on
+- Shopify and WordPress sites and stores, from domain to launch
+- CRM and marketing automation with HubSpot, GoHighLevel and n8n
+- AI-assisted content and creative pipelines
+- Web apps in React, Next.js and TypeScript
+
+### Find me
+- LinkedIn: [linkedin.com/in/john-vundi](https://www.linkedin.com/in/john-vundi/)
+- Instagram: [@vundi.exe](https://www.instagram.com/vundi.exe/)
